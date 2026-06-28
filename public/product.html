@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details - ShopHub</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a href="/" class="logo">ShopHub</a>
+      <nav>
+        <a href="/">Products</a>
+        <a href="/orders.html">Orders</a>
+        <a href="/cart.html" class="cart-link">
+          Cart <span class="cart-badge" id="cart-count">0</span>
+        </a>
+        <div id="auth-links" style="display:flex;gap:1rem;">
+          <a href="/login.html">Login</a>
+          <a href="/register.html">Register</a>
+        </div>
+        <div id="user-menu" class="user-menu" style="display:none;">
+          <span>Hi, <strong id="username-display"></strong></span>
+          <a href="#" id="logout-btn">Logout</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <a href="/" class="back-link">&larr; Back to products</a>
+    <div id="alert-container"></div>
+    <div id="product-container">
+      <div class="loading">Loading product...</div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 ShopHub. All rights reserved.</p>
+  </footer>
+
+  <script src="/js/app.js"></script>
+  <script src="/js/product.js"></script>
+</body>
+</html>
